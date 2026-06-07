@@ -1,0 +1,211 @@
+{
+  "timestamp": "2026-01-03T19:50:56.795218",
+  "tests": [
+    {
+      "name": "Scenarios List API",
+      "status": "PASS",
+      "status_code": 200
+    },
+    {
+      "name": "Recommend Scenario API",
+      "status": "FAIL",
+      "status_code": 422
+    },
+    {
+      "name": "Custom Analysis API",
+      "status": "FAIL",
+      "status_code": 422
+    },
+    {
+      "name": "Button focus styles - :focus-visible support",
+      "status": "PASS",
+      "type": "accessibility"
+    },
+    {
+      "name": "Keyboard navigation - Tab key support",
+      "status": "PASS",
+      "type": "accessibility"
+    },
+    {
+      "name": "Reduced animation support - prefers-reduced-motion",
+      "status": "PASS",
+      "type": "accessibility"
+    },
+    {
+      "name": "High contrast - WCAG AA standard",
+      "status": "PASS",
+      "type": "accessibility"
+    },
+    {
+      "name": "Form labels - Properly associated",
+      "status": "PASS",
+      "type": "accessibility"
+    },
+    {
+      "name": "Alt text - Image descriptions",
+      "status": "PASS",
+      "type": "accessibility"
+    },
+    {
+      "name": "Responsive - Desktop",
+      "status": "PASS",
+      "type": "responsive"
+    },
+    {
+      "name": "Responsive - Tablet",
+      "status": "PASS",
+      "type": "responsive"
+    },
+    {
+      "name": "Responsive - Mobile",
+      "status": "PASS",
+      "type": "responsive"
+    },
+    {
+      "name": "Primary button (btn-primary) - Blue gradient",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Button Styles"
+    },
+    {
+      "name": "AI button (btn-ai) - Purple gradient",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Button Styles"
+    },
+    {
+      "name": "Shimmer effect - ::before pseudo-element",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Button Styles"
+    },
+    {
+      "name": "Disabled state - opacity and cursor",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Button Styles"
+    },
+    {
+      "name": "Focus state - Blue halo effect",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Form Inputs"
+    },
+    {
+      "name": "Hover effect - Shadow enhancement",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Form Inputs"
+    },
+    {
+      "name": "Placeholder style - Italic gray",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Form Inputs"
+    },
+    {
+      "name": "Custom form container - Improved design",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Form Inputs"
+    },
+    {
+      "name": "Blue gradient background",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Scenario Chips"
+    },
+    {
+      "name": "Shimmer effect",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Scenario Chips"
+    },
+    {
+      "name": "Upward animation",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Scenario Chips"
+    },
+    {
+      "name": "Active state",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Scenario Chips"
+    },
+    {
+      "name": "Gradient background",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Recommendation Cards"
+    },
+    {
+      "name": "Score badge",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Recommendation Cards"
+    },
+    {
+      "name": "Hover animation",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Recommendation Cards"
+    },
+    {
+      "name": "Shadow effect",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Recommendation Cards"
+    },
+    {
+      "name": "Loading animation - spin effect",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Status Messages"
+    },
+    {
+      "name": "Success message - Green gradient",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Status Messages"
+    },
+    {
+      "name": "Error message - Red gradient",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Status Messages"
+    },
+    {
+      "name": "Warning message - Orange gradient",
+      "status": "PASS",
+      "type": "ui_enhancement",
+      "category": "Status Messages"
+    },
+    {
+      "name": "Use transform and opacity for animations (GPU acceleration)",
+      "status": "PASS",
+      "type": "performance"
+    },
+    {
+      "name": "All transitions use cubic-bezier (smooth animation)",
+      "status": "PASS",
+      "type": "performance"
+    },
+    {
+      "name": "Pseudo-elements reduce DOM nodes",
+      "status": "PASS",
+      "type": "performance"
+    },
+    {
+      "name": "CSS variables improve maintainability",
+      "status": "PASS",
+      "type": "performance"
+    }
+  ],
+  "summary": {
+    "total_tests": 36,
+    "passed": 34,
+    "failed": 2,
+    "pass_rate": "94.4%"
+  }
+}
